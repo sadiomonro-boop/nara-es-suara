@@ -2,7 +2,7 @@
 // short story to /output/entry.txt, then self-validates the gate:
 // UTF-8 text, 1-1000 characters, not only whitespace.
 // Deterministic: no input, no network, no randomness, no clock — every run
-// writes the same 782 characters. The story below is original work written
+// writes the same 850 characters. The story below is original work written
 // for this entry: a market ice-seller whose ice blocks each hold one sound,
 // and the one block she refuses to sell.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -16,7 +16,8 @@ const STORY =
   "saat orangnya pergi. Hari ini panas sekali. Seorang lelaki berjas membeli " +
   "balok terakhir yang tersisa—es berisi suara ibu Nara tertawa. Nara " +
   "memandang balok itu lama. Lalu ia mengembalikannya ke dalam peti, menutup " +
-  "rapat, dan berkata, \"Yang ini tidak dijual.\" Lelaki itu marah, lalu pergi. " +
+  "rapat, dan berkata, \"Yang ini tidak dijual.\" Ia mengembalikan uangnya. " +
+  "Lelaki itu membanting uang ke gerobak, lalu pergi. Tangan Nara gemetar. " +
   "Nara duduk di samping gerobak, membuka peti sedikit. Tawa itu keluar, " +
   "ringan seperti uap, dan untuk sesaat seluruh pasar terdengar seperti rumah.";
 
